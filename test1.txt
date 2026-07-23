@@ -1,0 +1,22 @@
+fn greet(name) {
+    print name;
+}
+
+let x = 10;
+let y = 20;
+let sum = x + y;
+print sum;
+
+greet("Hello");
+
+let count = 3;
+while (count > 0) {
+    print count;
+    let count = count - 1;
+}
+
+if (sum > 25) {
+    print sum;
+} else {
+    print 0;
+}
